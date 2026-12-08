@@ -12,6 +12,7 @@ My Snowflake SQL practice scripts from my training, organized by topic. Each scr
 | 04_Stages.sql | Stages: User, Table, Named Internal, and External |
 | 05_Copy_Into.sql | COPY INTO: loading, unloading, COPY FILES, and Storage Integration |
 | 06_Snowpipe.sql |  Snowpipe : Creating Snowpipe and Notification_Integration |
+| 07_Caching.sql | Caching in snowflake and types Query result cache, Metadata Cache, Local Disk Cache |
 
 
 ## How to use
